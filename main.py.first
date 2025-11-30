@@ -1,0 +1,13 @@
+def my_clacution(num ,num2):
+    try:
+        num = int(input("enter first number "))
+        num2 = int(input("enter the second "))
+    for i in num and t in num2:
+         divd = i/t
+        multip =i*t
+        substr + i-t
+        add t+i
+
+    expte:
+         print("this is not a number you'r fool")
+         
